@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOES SHOP </title>
+    <style>
+        * {
+            margin: 0;
+        }
+
+        ul {
+            background-color: rgb(1, 9, 39);
+            color: rgb(238, 235, 235);
+            display: flex;
+            font-size: 18px;
+            list-style-type: none;
+            padding: 12px;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+
+        input,
+        .btn-1 {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .btn-1 {
+            position: relative;
+            right: 6px;
+            background-color: rgb(86, 159, 248);
+            border: none;
+        }
+
+        input:focus {
+            outline: none;
+        }
+
+        .btn-1:hover {
+            background-color: red;
+            color: white;
+            cursor: pointer;
+        }
+
+        .card {
+            width: 250px;
+            /* height: 100px; */
+            border: 2px solid gray;
+            line-height: 25px;
+            border-radius: 10px;
+            text-align: center;
+            overflow: hidden;
+            margin: 20px;
+            transition: 3s ease;
+            box-shadow: 3px 10px 20px rgb(107, 106, 106);
+
+        }
+
+        .card:hover {
+            cursor: pointer;
+            box-shadow: 3px 10px 20px rgb(0, 0, 0);
+            transform: translateY(-10px);
+        }
+
+        img {
+            width: 100%;
+            height: 200px;
+            border-radius: 6px;
+
+        }
+
+        .heading {
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .card-btn {
+            width: 100%;
+            padding: 10px;
+            margin-top: 11px;
+            background-color: rgb(162, 244, 255);
+            color: rgb(37, 35, 35);
+            border: none;
+            /* overflow: hidden; */
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+            padding: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li>HOME</li>
+        <li>ABOUT</li>
+        <li>SERVICES</li>
+        <li>CONTACT US</li>
+        <li>REGISTER</li>
+        <li>LOGIN</li>
+        <div>
+            <input type="text" placeholder="Search here...">
+            <button class="btn-1">SEARCH</button>
+        </div>
+    </ul>
+
+    <div class="container">
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/I/71pl8w5xXJL._AC_UY1000_.jpg" alt="">
+            <span class="heading">Title:</span> JM LOOKS <br>
+            <span class="heading">Price:</span> 611/- <br>
+            <span class="heading">Desc:</span> Non-Slip Womens Shoes Casual Shoes <br>
+            <span class="heading">Rating:</span> 9.4 <br>
+            <button class="card-btn">ADD TO CART</button>
+        </div>
+
+        <div class="card">
+            <img src="https://egoss.in/cdn/shop/files/PLG_4264copy.jpg?v=1767439855&width=2000" alt="">
+            <span class="heading">Title:</span> E GOSS <br>
+            <span class="heading">Price:</span> 3199/- <br>
+            <span class="heading">Desc:</span> Formal Leather Laceup Shoes For Men <br>
+            <span class="heading">Rating:</span> 8.9 <br>
+            <button class="card-btn">ADD TO CART</button>
+        </div>
+
+        <div class="card">
+            <img src="https://www.mumkins.in/cdn/shop/files/boys-shoes-accord-001-blue-1.jpg?v=1757335783&width=1080" alt="">
+            <span class="heading">Title:</span> MUMKINS <br>
+            <span class="heading">Price:</span> 1349/- <br>
+            <span class="heading">Desc:</span> Blue Kids Sports Shoes <br>
+            <span class="heading">Rating:</span> 9.2 <br>
+            <button class="card-btn">ADD TO CART</button>
+        </div>
+
+        <div class="card">
+            <img src="https://banjaaran.in/cdn/shop/files/SMP07345.jpg?v=1759715089&width=3840" alt="">
+            <span class="heading">Title:</span> BANJAARAN <br>
+            <span class="heading">Price:</span> 6599/- <br>
+            <span class="heading">Desc:</span> Premium quality shoes <br>
+            <span class="heading">Rating:</span> 9.9 <br>
+            <button class="card-btn">ADD TO CART</button>
+        </div>
+        <div class="card">
+            <img src="https://www.horex.in/wp-content/uploads/2023/05/V802_blue_horex-e1685002347277.jpg" alt="">
+            <span class="heading">Title:</span> HOREX <br>
+            <span class="heading">Price:</span> 3129/- <br>
+            <span class="heading">Desc:</span> Men's Blue Leather Casual Shoes <br>
+            <span class="heading">Rating:</span> 7.8 <br>
+            <button class="card-btn">ADD TO CART</button>
+        </div>
+
+        <div class="card">
+            <img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2026/JANUARY/29/4hr8CTeG_2b7969c4ca9f48dd86ea47a91bd5a559.jpg" alt="">
+            <span class="heading">Title:</span>MYNTRA<br>
+            <span class="heading">Price:</span> 3999/- <br>
+            <span class="heading">Desc:</span> Men Balt Sports Shoes <br>
+            <span class="heading">Rating:</span> 8.5 <br>
+            <button class="card-btn">ADD TO CART</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.meesho.com/images/products/705991664/wbkwp_512.webp?width=512" alt="">
+            <span class="heading">Title:</span> WOMEN SHOES <br>
+            <span class="heading">Price:</span> 2599/- <br>
+            <span class="heading">Desc:</span> TRENDY CASUALS <br>
+            <span class="heading">Rating:</span> 6.9 <br>
+            <button class="card-btn">ADD TO CART</button>
+        </div>
+
+        <div class="card">
+            <img src="https://assets.ajio.com/medias/sys_master/root/20240920/AYhM/66ecd005260f9c41e815e094/-473Wx593H-700446276-white-MODEL.jpg" alt="">
+            <span class="heading">Title:</span> AJIO<br>
+            <span class="heading">Price:</span> 4990/- <br>
+            <span class="heading">Desc:</span> WHITE CASUAL SHOES <br>
+            <span class="heading">Rating:</span> 7.9 <br>
+            <button class="card-btn">ADD TO CART</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
